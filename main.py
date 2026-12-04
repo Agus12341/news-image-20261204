@@ -15,6 +15,7 @@ import struct
 import sys
 import zlib
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from font import GLYPHS
 from stories import ALL_STORIES, DATE, DATE_SHORT, GRID, LEAD, TICKER, UTC_EVENTS
 
